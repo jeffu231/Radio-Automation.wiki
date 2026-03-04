@@ -3,7 +3,7 @@
 
 Radio Automation is a purpose built audio player designed to be a off hours music player for my animated light display during the holidays. 
 
-<img src="https://github.com/jeffu231/Radio-Automation/Assets/ra_main_screen.png" width=600 />
+<img src="https://github.com/jeffu231/Radio-Automation/blob/master/Assets/ra_main_screen.png" width=600 />
 
 ## Features
 
